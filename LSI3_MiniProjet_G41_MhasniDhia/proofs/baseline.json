@@ -1,0 +1,49 @@
+{
+    "group": "G41",
+    "timestamp": "2026-12-25T23:28:52.363300+01:00",
+    "legitimate_port": 8041,
+    "anomaly_port": 8141,
+    "interface": "\\Device\\NPF_Loopback",
+    "authorized_flows": [
+        {
+            "protocol": "TCP",
+            "source_ip": "127.0.0.1",
+            "destination_ip": "127.0.0.1",
+            "source_port": 56105,
+            "destination_port": 8041,
+            "process": "python.exe"
+        },
+        {
+            "protocol": "TCP",
+            "source_ip": "127.0.0.1",
+            "destination_ip": "127.0.0.1",
+            "source_port": 56106,
+            "destination_port": 8041,
+            "process": "python.exe"
+        },
+        {
+            "protocol": "TCP",
+            "source_ip": "127.0.0.1",
+            "destination_ip": "127.0.0.1",
+            "source_port": 56107,
+            "destination_port": 8041,
+            "process": "python.exe"
+        },
+        {
+            "protocol": "TCP",
+            "source_ip": "127.0.0.1",
+            "destination_ip": "127.0.0.1",
+            "source_port": 56108,
+            "destination_port": 8041,
+            "process": "python.exe"
+        },
+        {
+            "protocol": "TCP",
+            "source_ip": "127.0.0.1",
+            "destination_ip": "127.0.0.1",
+            "source_port": 56109,
+            "destination_port": 8041,
+            "process": "python.exe"
+        }
+    ]
+}
